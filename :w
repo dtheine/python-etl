@@ -1,0 +1,10 @@
+#!/usr/local/bin/python
+import re
+
+raw = "   John   Smith   "
+
+def clean_name(raw):
+	return re.sub(r"\s+", " ", raw.strip().tolower())
+
+if __name__ == "__main__":
+	print(clean_name(raw))
